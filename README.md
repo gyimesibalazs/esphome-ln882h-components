@@ -7,7 +7,7 @@ a DC motor and a small speaker. They are specific to the LN882H: they use its ad
 |---|---|
 | `ln882h_bipolar_pwm` | Two PWM outputs on one advanced timer that are never high at the same time, for an LED string driven from both ends. Their sum is limited to 100 %. |
 | `ln882h_midi_player` | Music player on a PWM DAC (one GPIO, transistor, speaker): sampled instruments kept in a flash store, songs streamed over HTTP while they play, a beat pulse for light / motor effects. |
-| `ln882h_sendspin` | Minimal [Sendspin](https://github.com/Sendspin/spec) player (for Music Assistant): player role, PCM 16 / 48 kHz mono, plays through `ln882h_midi_player`. Includes [Monocypher](https://monocypher.org) (BSD-2-Clause OR CC0-1.0). |
+| `ln882h_sendspin` | Minimal [Sendspin](https://github.com/Sendspin/spec) player (for Music Assistant): player role, PCM 16 / 48 kHz mono, plays through `ln882h_midi_player`. Includes [Monocypher](https://monocypher.org) (BSD-2-Clause OR CC0-1.0) and the time filter of the Sendspin project (Apache-2.0). |
 
 ## Use
 
