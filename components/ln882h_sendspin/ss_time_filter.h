@@ -13,8 +13,8 @@
 // limitations under the License.
 
 // Origin: https://github.com/Sendspin/time-filter, cpp/sendspin_time_filter.h at commit
-// 531e2707a6e82f30efe335b0f87eaa4b29390021 (2026-10-14).
-// Modified for ln882h_sendspin (2026-12-03): wrapped in namespace `sendspin`; std::mutex removed (not available on
+// 531e2707a6e82f30efe335b0f87eaa4b29390021.
+// Modified for ln882h_sendspin: wrapped in namespace `sendspin`; std::mutex removed (not available on
 // the bare-metal toolchain; see "Threading" below); count() accessor added; get_error() guarded against the infinite
 // covariance of an empty filter. The arithmetic is unchanged and bit-identical to the reference (tested by
 // tests/sendspin/test_time_filter.cpp against the unmodified reference).
